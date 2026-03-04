@@ -1,0 +1,404 @@
+[Script Info]
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 1920
+PlayResY: 1080
+Timer: 100.0
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,sans-serif,71,&H00FFFFFF,&H00FFFFFF,&H000F0F0F,&H000F0F0F,0,0,0,0,100,100,0,0.00,1,2,3,2,20,20,20,0
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:19.08,0:00:20.11,Default,,0,0,0,,Hee hee hee hee!
+Dialogue: 0,0:00:28.02,0:00:28.72,Default,,0,0,0,,AAAAAHH!
+Dialogue: 0,0:00:35.53,0:00:36.56,Default,,0,0,0,,AAAAHHHH!
+Dialogue: 0,0:00:39.87,0:00:44.51,Default,,0,0,0,,{\i1}Kid versus Kat versus{\i0}\N{\i1}Kid versus Kat!!!{\i0}
+Dialogue: 0,0:00:54.51,0:00:57.34,Default,,0,0,0,,What can I interest\Nyou in swapping today?
+Dialogue: 0,0:00:58.88,0:01:01.58,Default,,0,0,0,,I'll give you anything you\Nwant in the store for it.
+Dialogue: 0,0:01:09.16,0:01:10.23,Default,,0,0,0,,I'm home!
+Dialogue: 0,0:01:10.23,0:01:11.26,Default,,0,0,0,,Coop get down here.
+Dialogue: 0,0:01:11.26,0:01:12.53,Default,,0,0,0,,You've gotta see this!
+Dialogue: 0,0:01:12.53,0:01:14.13,Default,,0,0,0,,Daddy! Daddy! Come look.
+Dialogue: 0,0:01:14.13,0:01:15.30,Default,,0,0,0,,{\i1}Later, honey.{\i0}
+Dialogue: 0,0:01:15.30,0:01:16.23,Default,,0,0,0,,Hmph.
+Dialogue: 0,0:01:16.24,0:01:17.57,Default,,0,0,0,,Coop!
+Dialogue: 0,0:01:17.57,0:01:18.64,Default,,0,0,0,,What's up, Dad?
+Dialogue: 0,0:01:18.64,0:01:20.54,Default,,0,0,0,,I was going to\Nspend the afternoon
+Dialogue: 0,0:01:20.54,0:01:22.21,Default,,0,0,0,,repairing this keen\Nold rotary phone.
+Dialogue: 0,0:01:22.21,0:01:23.54,Default,,0,0,0,,Yawn.
+Dialogue: 0,0:01:23.54,0:01:26.17,Default,,0,0,0,,But then I made\Na trade for this!
+Dialogue: 0,0:01:26.18,0:01:28.55,Default,,0,0,0,,{\i1}The Mechazor{\i0}\N{\i1}Warrior Model Kit!{\i0}
+Dialogue: 0,0:01:28.55,0:01:31.92,Default,,0,0,0,,{\i1}I had one of these{\i0}\N{\i1}when I was your age!{\i0}
+Dialogue: 0,0:01:31.92,0:01:33.25,Default,,0,0,0,,This baby's fully loaded!
+Dialogue: 0,0:01:33.25,0:01:35.82,Default,,0,0,0,,The Thunder Pow\NLauncher, Cybershield
+Dialogue: 0,0:01:35.82,0:01:38.89,Default,,0,0,0,,and the super cool\NZword of Zowthra!
+Dialogue: 0,0:01:38.89,0:01:40.59,Default,,0,0,0,,{\i1}Boy.{\i0}
+Dialogue: 0,0:01:40.59,0:01:42.99,Default,,0,0,0,,These instructions\Nsure are complicated.
+Dialogue: 0,0:01:44.03,0:01:45.80,Default,,0,0,0,,Instructions\Nare for wimps!
+Dialogue: 0,0:01:48.27,0:01:49.27,Default,,0,0,0,,Hmmm.
+Dialogue: 0,0:01:50.84,0:01:53.24,Default,,0,0,0,,"Super Duper\NWacky Swack Glue."
+Dialogue: 0,0:01:53.24,0:01:56.28,Default,,0,0,0,,"Will stick anything to\Nanything in seconds!"
+Dialogue: 0,0:01:56.28,0:02:01.02,Default,,0,0,0,,I need a big splortch of it to\Nglue these bad boys together.
+Dialogue: 0,0:02:01.01,0:02:03.28,Default,,0,0,0,,{\i1}Daaaaaaddddyyyy!{\i0}
+Dialogue: 0,0:02:03.28,0:02:04.91,Default,,0,0,0,,Yes, Millie?
+Dialogue: 0,0:02:04.92,0:02:07.69,Default,,0,0,0,,You promised to look at my\NSki Hill Sophie surprise.
+Dialogue: 0,0:02:07.69,0:02:09.36,Default,,0,0,0,,So come look.
+Dialogue: 0,0:02:09.35,0:02:10.85,Default,,0,0,0,,But, I--
+Dialogue: 0,0:02:10.86,0:02:11.73,Default,,0,0,0,,{\i1}NOW!{\i0}
+Dialogue: 0,0:02:11.72,0:02:13.95,Default,,0,0,0,,Sorry, sweetie pie!
+Dialogue: 0,0:02:13.96,0:02:17.03,Default,,0,0,0,,I'll just stay here and\Nget a head start on the model.
+Dialogue: 0,0:02:17.03,0:02:18.73,Default,,0,0,0,,Nothing doing, mister!
+Dialogue: 0,0:02:18.73,0:02:20.26,Default,,0,0,0,,We're building\Nthis one together!
+Dialogue: 0,0:02:20.27,0:02:22.84,Default,,0,0,0,,{\i1}Now, drop the glue{\i0}\N{\i1}and let's go, sport!{\i0}
+Dialogue: 0,0:02:31.64,0:02:35.34,Default,,0,0,0,,Ladies, Gentlemen,\Nand stinky brothers.
+Dialogue: 0,0:02:35.35,0:02:36.35,Default,,0,0,0,,Hunh.
+Dialogue: 0,0:02:36.35,0:02:39.02,Default,,0,0,0,,Introducing Ski\NHill Sophie!
+Dialogue: 0,0:02:42.29,0:02:43.39,Default,,0,0,0,,Yeah!
+Dialogue: 0,0:02:45.06,0:02:47.93,Default,,0,0,0,,Wo ho ho! All\Nright! Hooray!
+Dialogue: 0,0:02:47.93,0:02:50.13,Default,,0,0,0,,Amazing!\NUnbelievable!\NGotta go!
+Dialogue: 0,0:02:50.13,0:02:53.20,Default,,0,0,0,,Hey! That was just\NSophie's practice jump.
+Dialogue: 0,0:02:53.20,0:02:55.40,Default,,0,0,0,,You're staying\Nright here, buddy.
+Dialogue: 0,0:02:55.40,0:02:56.67,Default,,0,0,0,,Hmph!
+Dialogue: 0,0:03:02.84,0:03:05.24,Default,,0,0,0,,OK, Millie. OK!
+Dialogue: 0,0:03:05.24,0:03:07.41,Default,,0,0,0,,There's only so much\Nski jump excitement
+Dialogue: 0,0:03:07.41,0:03:09.34,Default,,0,0,0,,a daddy can stand\Nin one day!
+Dialogue: 0,0:03:13.09,0:03:14.09,Default,,0,0,0,,Hey!
+Dialogue: 0,0:03:14.09,0:03:15.39,Default,,0,0,0,,What are you doing?
+Dialogue: 0,0:03:15.39,0:03:18.09,Default,,0,0,0,,Where do you think\Nyou're going?
+Dialogue: 0,0:03:19.32,0:03:20.29,Default,,0,0,0,,Agh!
+Dialogue: 0,0:03:21.19,0:03:22.12,Default,,0,0,0,,Agh!
+Dialogue: 0,0:03:23.36,0:03:24.93,Default,,0,0,0,,OK that's enough!
+Dialogue: 0,0:03:24.93,0:03:27.73,Default,,0,0,0,,Coop, I'm tired of you\Nfighting with Millie's cat.
+Dialogue: 0,0:03:27.73,0:03:30.30,Default,,0,0,0,,Aaah! You broke\Nmy new old phone!
+Dialogue: 0,0:03:30.30,0:03:32.07,Default,,0,0,0,,But he was messing\Nwith our model.
+Dialogue: 0,0:03:32.07,0:03:34.04,Default,,0,0,0,,He wasn't doing anything!
+Dialogue: 0,0:03:34.04,0:03:36.94,Default,,0,0,0,,One more fight and you'll be\Nsent to your room. Understood?
+Dialogue: 0,0:03:40.28,0:03:42.31,Default,,0,0,0,,Why you...
+Dialogue: 0,0:03:42.31,0:03:44.18,Default,,0,0,0,,Mrowr!
+Dialogue: 0,0:03:44.18,0:03:46.25,Default,,0,0,0,,Come back here you\Nlousy fur ball!
+Dialogue: 0,0:03:48.32,0:03:51.72,Default,,0,0,0,,Fine. Now you're\Nconfined to your room\Nfor the rest of the day.
+Dialogue: 0,0:03:58.33,0:04:00.90,Default,,0,0,0,,Bug-eyed, hairless\Ncreepazoid!
+Dialogue: 0,0:04:00.90,0:04:02.83,Default,,0,0,0,,I thought you might\Nbe hungry, son.
+Dialogue: 0,0:04:04.04,0:04:05.11,Default,,0,0,0,,HUNH!
+Dialogue: 0,0:04:05.10,0:04:07.27,Default,,0,0,0,,Coop, you have to\Nunderstand that
+Dialogue: 0,0:04:07.27,0:04:10.00,Default,,0,0,0,,as your parent I have\Nto "follow through"
+Dialogue: 0,0:04:10.01,0:04:11.28,Default,,0,0,0,,when I discipline you.
+Dialogue: 0,0:04:11.28,0:04:16.35,Default,,0,0,0,,So you will have to spend the\Nday in your room like I said.
+Dialogue: 0,0:04:16.35,0:04:20.89,Default,,0,0,0,,But that doesn't mean we can't\Nwork on the model in here!
+Dialogue: 0,0:04:23.22,0:04:24.92,Default,,0,0,0,,Awesome!
+Dialogue: 0,0:04:24.92,0:04:27.22,Default,,0,0,0,,Maybe this. Nope.
+Dialogue: 0,0:04:27.23,0:04:30.30,Default,,0,0,0,,Yeah, yeah, yeah.\NHand me the glue, Coop.
+Dialogue: 0,0:04:30.30,0:04:31.33,Default,,0,0,0,,{\i1}Daaaaaaad!{\i0}
+Dialogue: 0,0:04:31.33,0:04:32.90,Default,,0,0,0,,{\i1}You said you'd{\i0}\N{\i1}come and watch{\i0}
+Dialogue: 0,0:04:32.90,0:04:35.73,Default,,0,0,0,,{\i1}Rub My Tummy Tum Teddy's{\i0}\N{\i1}new tumble trick.{\i0}
+Dialogue: 0,0:04:35.73,0:04:39.10,Default,,0,0,0,,Uh. Well, a promise is a\Npromise. Come on, Coop.
+Dialogue: 0,0:04:39.10,0:04:41.27,Default,,0,0,0,,Sorry, Dad, I'm supposed\Nto stay in my room
+Dialogue: 0,0:04:41.27,0:04:42.77,Default,,0,0,0,,for the rest of the day.
+Dialogue: 0,0:04:42.77,0:04:45.34,Default,,0,0,0,,Remember "following\Nthrough"?
+Dialogue: 0,0:04:45.34,0:04:48.21,Default,,0,0,0,,{\i1}Yeah, Coop stays{\i0}\N{\i1}in his room!{\i0}
+Dialogue: 0,0:04:48.21,0:04:50.88,Default,,0,0,0,,All right, but save\Nthe Zword for me.
+Dialogue: 0,0:04:50.88,0:04:52.35,Default,,0,0,0,,Coming honey!
+Dialogue: 0,0:04:54.32,0:04:55.35,Default,,0,0,0,,HISS!
+Dialogue: 0,0:04:56.89,0:04:59.93,Default,,0,0,0,,Cybershield. Coool!
+Dialogue: 0,0:04:59.93,0:05:01.53,Default,,0,0,0,,What are you looking at?
+Dialogue: 0,0:05:03.46,0:05:06.16,Default,,0,0,0,,How 'bout a\Nlittle Thunderfist, Kat?
+Dialogue: 0,0:05:07.53,0:05:08.50,Default,,0,0,0,,Rrreeeoooow!
+Dialogue: 0,0:05:12.34,0:05:13.44,Default,,0,0,0,,Ooow!
+Dialogue: 0,0:05:13.44,0:05:15.01,Default,,0,0,0,,{\i1}Get offa me, monkey face!{\i0}
+Dialogue: 0,0:05:15.01,0:05:16.98,Default,,0,0,0,,Leave Mr. Kat alone!
+Dialogue: 0,0:05:18.34,0:05:20.47,Default,,0,0,0,,You two need to\Nbe separated.
+Dialogue: 0,0:05:24.35,0:05:25.82,Default,,0,0,0,,Huh?
+Dialogue: 0,0:05:25.82,0:05:28.92,Default,,0,0,0,,You two really do\Nneed to be separated!
+Dialogue: 0,0:05:32.89,0:05:35.79,Default,,0,0,0,,Super Duper\NWacky Swack Glue.
+Dialogue: 0,0:05:35.79,0:05:37.96,Default,,0,0,0,,{\i1}OK, on the count{\i0}\N{\i1}of three, Millie.{\i0}
+Dialogue: 0,0:05:37.96,0:05:38.49,Default,,0,0,0,,One.
+Dialogue: 0,0:05:38.50,0:05:39.40,Default,,0,0,0,,Two.
+Dialogue: 0,0:05:39.40,0:05:40.40,Default,,0,0,0,,Three!
+Dialogue: 0,0:05:40.40,0:05:43.27,Default,,0,0,0,,Owwwwww!\N- Meeeoowwww!
+Dialogue: 0,0:05:43.27,0:05:46.94,Default,,0,0,0,,Well, it looks like you\Ntwo are stuck together
+Dialogue: 0,0:05:46.94,0:05:49.14,Default,,0,0,0,,so you better find a\Nway to get along
+Dialogue: 0,0:05:49.14,0:05:51.21,Default,,0,0,0,,until I can unstick you.
+Dialogue: 0,0:05:52.58,0:05:54.32,Default,,0,0,0,,Grrrrrrrrrrr!
+Dialogue: 0,0:05:59.99,0:06:02.39,Default,,0,0,0,,I'm gonna knock this\None into tomorrow.
+Dialogue: 0,0:06:05.56,0:06:06.39,Default,,0,0,0,,Oof!
+Dialogue: 0,0:06:09.99,0:06:10.96,Default,,0,0,0,,MMERRREEOOW!
+Dialogue: 0,0:06:24.28,0:06:25.31,Default,,0,0,0,,Ugh!
+Dialogue: 0,0:06:25.31,0:06:25.98,Default,,0,0,0,,Heh, heh, heh, heh.
+Dialogue: 0,0:06:36.15,0:06:41.35,Default,,0,0,0,,We found this book, Remedial\NRemedies For Ridiculous Mishaps.
+Dialogue: 0,0:06:41.36,0:06:43.56,Default,,0,0,0,,The book says that if you\Nwant to dissolve glue,
+Dialogue: 0,0:06:43.56,0:06:45.19,Default,,0,0,0,,use perfume.
+Dialogue: 0,0:06:48.63,0:06:51.00,Default,,0,0,0,,AAAAAHHHH!
+Dialogue: 0,0:06:51.00,0:06:51.60,Default,,0,0,0,,Nope.
+Dialogue: 0,0:06:51.60,0:06:52.63,Default,,0,0,0,,Don't worry, Mr. Kat.
+Dialogue: 0,0:06:52.64,0:06:54.04,Default,,0,0,0,,This ought to work.
+Dialogue: 0,0:06:54.04,0:06:56.61,Default,,0,0,0,,The book says it\Nscares away skunks too!
+Dialogue: 0,0:06:56.61,0:06:57.61,Default,,0,0,0,,Agh!
+Dialogue: 0,0:06:59.24,0:07:03.41,Default,,0,0,0,,It says a little elderly toe\Njam might loosen the gears.
+Dialogue: 0,0:07:03.42,0:07:05.15,Default,,0,0,0,,Aaaaahhh!
+Dialogue: 0,0:07:05.15,0:07:09.22,Default,,0,0,0,,I guess maybe I could let\Nyou work on the robot
+Dialogue: 0,0:07:09.22,0:07:11.02,Default,,0,0,0,,while we check more books.
+Dialogue: 0,0:07:11.02,0:07:12.95,Default,,0,0,0,,It says here that\Na couple of drops
+Dialogue: 0,0:07:12.96,0:07:15.49,Default,,0,0,0,,of radioactive\Nmeltonium might work.
+Dialogue: 0,0:07:15.49,0:07:18.49,Default,,0,0,0,,But they may grow an extra\Nhead and glow in the dark.
+Dialogue: 0,0:07:19.90,0:07:21.93,Default,,0,0,0,,Hmm. Now where\Nis that..?
+Dialogue: 0,0:07:21.93,0:07:23.10,Default,,0,0,0,,Screwdriver?
+Dialogue: 0,0:07:23.10,0:07:24.67,Default,,0,0,0,,What, is it\Nbooby-trapped\Nor something?
+Dialogue: 0,0:07:24.67,0:07:25.97,Default,,0,0,0,,Meow.
+Dialogue: 0,0:07:25.97,0:07:27.40,Default,,0,0,0,,Well ... thanks then.
+Dialogue: 0,0:07:27.41,0:07:28.68,Default,,0,0,0,,I guess.
+Dialogue: 0,0:07:31.91,0:07:33.31,Default,,0,0,0,,Mechazor Warrior.
+Dialogue: 0,0:07:33.31,0:07:37.31,Default,,0,0,0,,Defend Earth\Nfrom alien invasion!
+Dialogue: 0,0:07:37.32,0:07:40.22,Default,,0,0,0,,Yeeess!
+Dialogue: 0,0:07:43.05,0:07:45.22,Default,,0,0,0,,Attention hostile alien.
+Dialogue: 0,0:07:45.22,0:07:48.42,Default,,0,0,0,,{\i1}You have been targeted{\i0}\N{\i1}for E-lim-ination.{\i0}
+Dialogue: 0,0:07:48.43,0:07:50.70,Default,,0,0,0,,THAT wasn't\Nmentioned on the box!
+Dialogue: 0,0:07:50.70,0:07:54.44,Default,,0,0,0,,Pre-pare to be\NE-lim-inated
+Dialogue: 0,0:07:58.27,0:08:02.71,Default,,0,0,0,,You re-programmed the Mechazor\NWarrior to eliminate ME!
+Dialogue: 0,0:08:04.48,0:08:07.08,Default,,0,0,0,,{\i1}Attention{\i0}\N{\i1}hostile alien.{\i0}
+Dialogue: 0,0:08:07.08,0:08:11.25,Default,,0,0,0,,Pre-pare to be\NE-lim-inated.
+Dialogue: 0,0:08:11.25,0:08:12.28,Default,,0,0,0,,Meerroow?
+Dialogue: 0,0:08:15.72,0:08:19.36,Default,,0,0,0,,You have been targeted\Nfor E-lim-ination.
+Dialogue: 0,0:08:19.36,0:08:20.99,Default,,0,0,0,,Nice going, bald brain!
+Dialogue: 0,0:08:20.99,0:08:23.62,Default,,0,0,0,,Whatever comes after\Nme comes after you too!
+Dialogue: 0,0:08:31.74,0:08:36.58,Default,,0,0,0,,The only way we're getting out\Nof this is by working together!
+Dialogue: 0,0:08:36.58,0:08:40.25,Default,,0,0,0,,Or I can just drag you\Nalong for the ride!
+Dialogue: 0,0:08:41.45,0:08:43.68,Default,,0,0,0,,E-lim-ination!
+Dialogue: 0,0:08:43.68,0:08:46.11,Default,,0,0,0,,That thing is soooo cool!
+Dialogue: 0,0:08:46.12,0:08:47.35,Default,,0,0,0,,{\i1}Thunderfist!{\i0}
+Dialogue: 0,0:08:51.26,0:08:52.36,Default,,0,0,0,,AAAAHHH!
+Dialogue: 0,0:08:58.50,0:09:00.60,Default,,0,0,0,,There is no escape.
+Dialogue: 0,0:09:03.34,0:09:06.41,Default,,0,0,0,,We found an ancient voodoo\Nritual to dissolve glue!
+Dialogue: 0,0:09:06.40,0:09:08.47,Default,,0,0,0,,{\i1}Sounds great, Dad!{\i0}
+Dialogue: 0,0:09:08.47,0:09:10.47,Default,,0,0,0,,E-lim-ination!
+Dialogue: 0,0:09:18.68,0:09:21.05,Default,,0,0,0,,You cannot hide from me.
+Dialogue: 0,0:09:23.72,0:09:28.29,Default,,0,0,0,,Come out, come out,\Nwherever you are.
+Dialogue: 0,0:09:30.53,0:09:32.03,Default,,0,0,0,,We gotta get outta here.
+Dialogue: 0,0:09:33.27,0:09:35.54,Default,,0,0,0,,No! Wait! Not that way!
+Dialogue: 0,0:09:38.27,0:09:40.34,Default,,0,0,0,,Way to go, freak-piece,\Nyou really --
+Dialogue: 0,0:09:40.34,0:09:41.07,Default,,0,0,0,,Meowl!
+Dialogue: 0,0:09:41.07,0:09:42.17,Default,,0,0,0,,Huh?
+Dialogue: 0,0:09:42.17,0:09:45.47,Default,,0,0,0,,Pre-pare to be eliminated.
+Dialogue: 0,0:09:45.48,0:09:46.45,Default,,0,0,0,,Aaaahhhhhh!
+Dialogue: 0,0:09:57.22,0:09:57.75,Default,,0,0,0,,Uh-oh.
+Dialogue: 0,0:09:59.66,0:10:00.46,Default,,0,0,0,,Dive!
+Dialogue: 0,0:10:02.49,0:10:04.39,Default,,0,0,0,,You will pay for that.
+Dialogue: 0,0:10:05.80,0:10:07.23,Default,,0,0,0,,You are doomed.
+Dialogue: 0,0:10:07.23,0:10:09.16,Default,,0,0,0,,We need to fight\Nback or we're toast!
+Dialogue: 0,0:10:09.17,0:10:10.37,Default,,0,0,0,,Toast?
+Dialogue: 0,0:10:10.37,0:10:11.47,Default,,0,0,0,,Grab those plates!
+Dialogue: 0,0:10:12.60,0:10:14.13,Default,,0,0,0,,Let's lock and load, Kat!
+Dialogue: 0,0:10:17.61,0:10:18.81,Default,,0,0,0,,Ha ha ha.
+Dialogue: 0,0:10:18.81,0:10:20.51,Default,,0,0,0,,Cybershield.
+Dialogue: 0,0:10:20.51,0:10:25.25,Default,,0,0,0,,It is time for\Nfinal e-lim-ination!
+Dialogue: 0,0:10:25.25,0:10:28.69,Default,,0,0,0,,Zword of Zowthra!
+Dialogue: 0,0:10:28.69,0:10:29.76,Default,,0,0,0,,AHHHHHHH!
+Dialogue: 0,0:10:30.69,0:10:32.86,Default,,0,0,0,,{\i1}E-lim-ination!{\i0}
+Dialogue: 0,0:10:32.86,0:10:34.19,Default,,0,0,0,,This oughta work.
+Dialogue: 0,0:10:34.19,0:10:36.26,Default,,0,0,0,,The book says it\Nscares away skunks.
+Dialogue: 0,0:10:40.53,0:10:41.66,Default,,0,0,0,,Danger.
+Dialogue: 0,0:10:41.67,0:10:44.40,Default,,0,0,0,,Mechazor Warrior\Nmalfunction!
+Dialogue: 0,0:10:47.14,0:10:49.34,Default,,0,0,0,,{\i1}Did I hear the Mechazor{\i0}\N{\i1}Warrior in here?{\i0}
+Dialogue: 0,0:10:51.24,0:10:54.44,Default,,0,0,0,,My beautiful\NMechazor Warrior.
+Dialogue: 0,0:10:54.45,0:10:57.58,Default,,0,0,0,,Kat programmed the\NMechazor to go crazy!
+Dialogue: 0,0:10:57.58,0:11:00.25,Default,,0,0,0,,Mr. Kat, you're free!
+Dialogue: 0,0:11:00.25,0:11:02.75,Default,,0,0,0,,Millie's goo must have\Ndissolved the glue...
+Dialogue: 0,0:11:02.75,0:11:04.35,Default,,0,0,0,,and my hands.
+Dialogue: 0,0:11:04.36,0:11:07.46,Default,,0,0,0,,This is what I get for throwing\Naway the instructions.
+Dialogue: 0,0:11:07.46,0:11:09.39,Default,,0,0,0,,Can you forgive\Nme, partner?
+Dialogue: 0,0:11:09.39,0:11:13.43,Default,,0,0,0,,Maybe, if I don't have\Nto clean this up alone.
+Dialogue: 0,0:11:13.43,0:11:16.43,Default,,0,0,0,,We started it together,\Nwe finish it together!
+Dialogue: 0,0:11:16.43,0:11:17.33,Default,,0,0,0,,Great!
+Dialogue: 0,0:11:17.34,0:11:19.41,Default,,0,0,0,,Let's start with him.
+Dialogue: 0,0:11:19.40,0:11:20.40,Default,,0,0,0,,Meeeeah!
+Dialogue: 0,0:11:27.71,0:11:29.41,Default,,0,0,0,,{\i1}Oh Millie!{\i0}
+Dialogue: 0,0:11:29.41,0:11:32.34,Default,,0,0,0,,I got something\Nspecial for Mr. Kat!
+Dialogue: 0,0:11:32.35,0:11:34.52,Default,,0,0,0,,{\i1}Fishy Frisky Bits!{\i0}
+Dialogue: 0,0:11:39.32,0:11:40.39,Default,,0,0,0,,Agh!
+Dialogue: 0,0:11:43.63,0:11:46.57,Default,,0,0,0,,I really don't like that cat.
+Dialogue: 0,0:11:49.43,0:11:50.60,Default,,0,0,0,,His favourite!
+Dialogue: 0,0:11:50.60,0:11:52.30,Default,,0,0,0,,Thanks, Daddy.
+Dialogue: 0,0:11:55.84,0:11:57.57,Default,,0,0,0,,Isn't he the\Ncutest, Daddy?
+Dialogue: 0,0:12:00.35,0:12:01.58,Default,,0,0,0,,Uhhhhh....
+Dialogue: 0,0:12:01.58,0:12:03.81,Default,,0,0,0,,Dad! Did you remember\Nmy Choco-Blast Bar?
+Dialogue: 0,0:12:03.82,0:12:06.55,Default,,0,0,0,,I was low on cash after\Nbuying Kat's treats
+Dialogue: 0,0:12:06.55,0:12:10.49,Default,,0,0,0,,but there was a sale on\Nsoy pecan spinach bars!
+Dialogue: 0,0:12:10.49,0:12:11.56,Default,,0,0,0,,Here!
+Dialogue: 0,0:12:11.56,0:12:12.59,Default,,0,0,0,,GAAHH!
+Dialogue: 0,0:12:12.59,0:12:13.66,Default,,0,0,0,,Thanks, Dad.
+Dialogue: 0,0:12:13.66,0:12:14.39,Default,,0,0,0,,Gah!
+Dialogue: 0,0:12:14.39,0:12:15.39,Default,,0,0,0,,{\i1}Phoebe!{\i0}
+Dialogue: 0,0:12:15.39,0:12:16.66,Default,,0,0,0,,Hi gang! Guess what?
+Dialogue: 0,0:12:16.66,0:12:18.66,Default,,0,0,0,,There's a neighbourhood\NPet Pageant this weekend
+Dialogue: 0,0:12:18.66,0:12:22.46,Default,,0,0,0,,and my mom's letting me show\NHoney-Fluff all by myself!
+Dialogue: 0,0:12:22.47,0:12:24.70,Default,,0,0,0,,You should come and\Nwatch us win, Coop.
+Dialogue: 0,0:12:25.67,0:12:29.51,Default,,0,0,0,,Maybe you and Mr. Kitty\Ncould learn a thing or two.
+Dialogue: 0,0:12:29.51,0:12:31.41,Default,,0,0,0,,It's Mr. Kat!
+Dialogue: 0,0:12:31.41,0:12:32.78,Default,,0,0,0,,Of course it is.
+Dialogue: 0,0:12:32.78,0:12:37.35,Default,,0,0,0,,she'll get to travel around\Nand do all the pet shows!
+Dialogue: 0,0:12:37.35,0:12:39.55,Default,,0,0,0,,Really? The winner\Ngoes on tour?
+Dialogue: 0,0:12:39.55,0:12:40.68,Default,,0,0,0,,Of course!
+Dialogue: 0,0:12:40.69,0:12:42.59,Default,,0,0,0,,Gasp! We've got to go!
+Dialogue: 0,0:12:42.59,0:12:45.42,Default,,0,0,0,,The pageant's in\Nonly 107 hours.
+Dialogue: 0,0:12:45.42,0:12:47.35,Default,,0,0,0,,Hmmm.
+Dialogue: 0,0:12:47.36,0:12:50.23,Default,,0,0,0,,Grrr! Who cares about a\Ndumb old pet pageant?
+Dialogue: 0,0:12:50.23,0:12:54.47,Default,,0,0,0,,I bet Mr. Kat could\Nbeat Honey-Fluff easy!
+Dialogue: 0,0:12:56.23,0:12:59.60,Default,,0,0,0,,Mr. Kat is the bestest\Ncat in the whole world!
+Dialogue: 0,0:12:59.60,0:13:02.00,Default,,0,0,0,,I can't wait to see the\Nlook on Phoebe's face
+Dialogue: 0,0:13:02.01,0:13:04.38,Default,,0,0,0,,when we crush her dreams!
+Dialogue: 0,0:13:04.38,0:13:05.98,Default,,0,0,0,,That's the spirit.
+Dialogue: 0,0:13:05.98,0:13:10.38,Default,,0,0,0,,Yeah! And I can't wait to wave\Ngoodbye when you're out on tour.
+Dialogue: 0,0:13:10.38,0:13:12.51,Default,,0,0,0,,Far, far away!
+Dialogue: 0,0:13:14.49,0:13:16.36,Default,,0,0,0,,Come on, Mr. Kat!
+Dialogue: 0,0:13:16.35,0:13:17.48,Default,,0,0,0,,Rarrr!
+Dialogue: 0,0:13:21.83,0:13:25.53,Default,,0,0,0,,Oooh! Maybe Mr. Kat doesn't\Nwanna be in a pet pageant.
+Dialogue: 0,0:13:25.53,0:13:28.70,Default,,0,0,0,,{\i1}Look, he's so excited{\i0}\N{\i1}he can hardly sit still!{\i0}
+Dialogue: 0,0:13:30.93,0:13:32.03,Default,,0,0,0,,Grrrrr.
+Dialogue: 0,0:13:32.04,0:13:33.54,Default,,0,0,0,,See?
+Dialogue: 0,0:13:33.54,0:13:35.27,Default,,0,0,0,,Now Mr. Kat is mad at me!
+Dialogue: 0,0:13:35.27,0:13:36.94,Default,,0,0,0,,{\i1}I shouldn't force{\i0}\N{\i1}him to do it!{\i0}
+Dialogue: 0,0:13:36.94,0:13:40.48,Default,,0,0,0,,Of course, Mr. Kat might\Nbe more enthusiastic
+Dialogue: 0,0:13:40.48,0:13:44.32,Default,,0,0,0,,if he knew one of the grand\Nprizes is a year's supply of...
+Dialogue: 0,0:13:44.32,0:13:45.85,Default,,0,0,0,,Fishy Frisky Bits.
+Dialogue: 0,0:13:53.79,0:13:55.46,Default,,0,0,0,,Rarr!
+Dialogue: 0,0:13:55.46,0:13:57.99,Default,,0,0,0,,Yay! He's gonna do it!
+Dialogue: 0,0:13:58.00,0:14:01.33,Default,,0,0,0,,I'll even volunteer to\Nbe Mr. Kat's trainer.
+Dialogue: 0,0:14:01.33,0:14:02.00,Default,,0,0,0,,Meow!
+Dialogue: 0,0:14:02.00,0:14:03.53,Default,,0,0,0,,Grrrrrr!
+Dialogue: 0,0:14:03.54,0:14:05.77,Default,,0,0,0,,"K" plus "A" plus "T"!
+Dialogue: 0,0:14:05.77,0:14:07.77,Default,,0,0,0,,Goooo Mr. Kat!
+Dialogue: 0,0:14:09.77,0:14:13.47,Default,,0,0,0,,Let's see how well you\Nhandle an obstacle course.
+Dialogue: 0,0:14:14.55,0:14:15.62,Default,,0,0,0,,Aaaand go!
+Dialogue: 0,0:14:17.75,0:14:20.69,Default,,0,0,0,,Guess I'll have to eat\Nthis Fishy Frisky Bit myself!
+Dialogue: 0,0:14:21.62,0:14:22.59,Default,,0,0,0,,Meow!
+Dialogue: 0,0:14:26.42,0:14:27.99,Default,,0,0,0,,Whoooaahh! Ooof!
+Dialogue: 0,0:14:33.40,0:14:35.53,Default,,0,0,0,,Let's see if a few\Nmore encyclopaedias
+Dialogue: 0,0:14:35.53,0:14:36.90,Default,,0,0,0,,help Mr. Kat's posture.
+Dialogue: 0,0:14:40.07,0:14:41.50,Default,,0,0,0,,Way to go, Mr. Kat!
+Dialogue: 0,0:14:41.51,0:14:42.44,Default,,0,0,0,,Take a bow!
+Dialogue: 0,0:14:43.68,0:14:46.41,Default,,0,0,0,,Let's see how\Nwell you can pose.
+Dialogue: 0,0:14:52.95,0:14:54.78,Default,,0,0,0,,Yes! You love it!\NYou live it!
+Dialogue: 0,0:14:54.79,0:14:56.36,Default,,0,0,0,,Get happy! Get angry!
+Dialogue: 0,0:15:04.36,0:15:06.53,Default,,0,0,0,,Awwww! Did you\Nbump your head?
+Dialogue: 0,0:15:06.53,0:15:08.46,Default,,0,0,0,,Now we're ready to\Nkick some serious tail
+Dialogue: 0,0:15:08.47,0:15:09.84,Default,,0,0,0,,at the Pet Show.
+Dialogue: 0,0:15:09.83,0:15:12.50,Default,,0,0,0,,And then... goodbye Kat!
+Dialogue: 0,0:15:18.44,0:15:21.41,Default,,0,0,0,,You're entering a chicken\Ninto a pet pageant?
+Dialogue: 0,0:15:21.41,0:15:24.48,Default,,0,0,0,,Yeah! We raised Cacciatore\Nfrom when he was just an egg.
+Dialogue: 0,0:15:24.48,0:15:27.55,Default,,0,0,0,,He had a brother but we\Nneeded him for an omelette.
+Dialogue: 0,0:15:27.55,0:15:30.58,Default,,0,0,0,,Well, there's no way\Nhe'll beat Mr. Kat!
+Dialogue: 0,0:15:32.09,0:15:32.92,Default,,0,0,0,,Dennis?
+Dialogue: 0,0:15:32.92,0:15:35.39,Default,,0,0,0,,The judge made\Nme stage manager.
+Dialogue: 0,0:15:35.39,0:15:37.82,Default,,0,0,0,,If I follow his orders\Nfor the rest of the day,
+Dialogue: 0,0:15:37.83,0:15:39.50,Default,,0,0,0,,I get to keep\Nthe clipboard!
+Dialogue: 0,0:15:39.50,0:15:39.97,Default,,0,0,0,,Dennis!
+Dialogue: 0,0:15:39.96,0:15:44.10,Default,,0,0,0,,Good afternoon. I am\NMonsieur Flaubertie,
+Dialogue: 0,0:15:44.10,0:15:46.57,Default,,0,0,0,,the head judge for\Nthis pitiful...
+Dialogue: 0,0:15:46.57,0:15:49.64,Default,,0,0,0,,I mean, this most\Nillustrious Pet Pageant.
+Dialogue: 0,0:15:49.64,0:15:52.41,Default,,0,0,0,,Today's winners get all\Nthe usual perks:
+Dialogue: 0,0:15:52.41,0:15:56.41,Default,,0,0,0,,travel the globe, a year's\Nsupply of Fishy Frisky Bits,
+Dialogue: 0,0:15:56.41,0:15:58.98,Default,,0,0,0,,{\i1}some state-of-the-art pet{\i0}\N{\i1}toys ... dog chews...{\i0}
+Dialogue: 0,0:15:58.98,0:16:01.08,Default,,0,0,0,,{\i1}poopy bags....blah{\i0}\N{\i1}blah blah.{\i0}
+Dialogue: 0,0:16:01.09,0:16:01.76,Default,,0,0,0,,Meow!
+Dialogue: 0,0:16:01.75,0:16:03.12,Default,,0,0,0,,Awwwwww!
+Dialogue: 0,0:16:03.12,0:16:04.82,Default,,0,0,0,,You want it, you\Ngotta win it.
+Dialogue: 0,0:16:04.82,0:16:06.49,Default,,0,0,0,,Rarrrr!
+Dialogue: 0,0:16:06.49,0:16:07.89,Default,,0,0,0,,Moving on!
+Dialogue: 0,0:16:07.89,0:16:10.69,Default,,0,0,0,,I'm going to give two\Nvery lucky people
+Dialogue: 0,0:16:10.70,0:16:14.04,Default,,0,0,0,,the honour of being my\Nfellow "judges".
+Dialogue: 0,0:16:14.03,0:16:15.03,Default,,0,0,0,,Mmm.
+Dialogue: 0,0:16:15.03,0:16:15.86,Default,,0,0,0,,{\i1}You!{\i0}
+Dialogue: 0,0:16:15.87,0:16:16.90,Default,,0,0,0,,OOOH.
+Dialogue: 0,0:16:16.90,0:16:18.17,Default,,0,0,0,,{\i1}And you!{\i0}
+Dialogue: 0,0:16:18.17,0:16:19.60,Default,,0,0,0,,Uh, me?
+Dialogue: 0,0:16:19.60,0:16:20.63,Default,,0,0,0,,OK!
+Dialogue: 0,0:16:20.64,0:16:21.91,Default,,0,0,0,,Dad got picked to judge!
+Dialogue: 0,0:16:21.91,0:16:23.68,Default,,0,0,0,,We are so gonna win!
+Dialogue: 0,0:16:23.68,0:16:25.98,Default,,0,0,0,,Are you kidding? Dad'll\Nprobably mark us harder
+Dialogue: 0,0:16:25.98,0:16:27.91,Default,,0,0,0,,so it doesn't look like\Nhe's playing favourites.
+Dialogue: 0,0:16:27.91,0:16:30.64,Default,,0,0,0,,Phoebe! Are you part ninja?
+Dialogue: 0,0:16:30.65,0:16:33.75,Default,,0,0,0,,Coop, I'm so happy you've\Nstarted cat training.
+Dialogue: 0,0:16:33.75,0:16:36.18,Default,,0,0,0,,Now we'll see each other\Nat all the pet shows.
+Dialogue: 0,0:16:36.19,0:16:38.19,Default,,0,0,0,,Endless afternoons\Npracticing,
+Dialogue: 0,0:16:38.19,0:16:40.46,Default,,0,0,0,,late night\Nchoreography sessions,
+Dialogue: 0,0:16:40.46,0:16:41.79,Default,,0,0,0,,or just sharing\Na love seat
+Dialogue: 0,0:16:41.79,0:16:46.13,Default,,0,0,0,,while we comb our cats'\Nfur and, um, skin.
+Dialogue: 0,0:16:46.13,0:16:48.73,Default,,0,0,0,,What do you mean,\NALL the shows?
+Dialogue: 0,0:16:48.73,0:16:51.66,Default,,0,0,0,,Didn't you know the trainer\Nalways travels with the team?
+Dialogue: 0,0:16:51.67,0:16:52.80,Default,,0,0,0,,Gotta go!
+Dialogue: 0,0:16:52.80,0:16:54.47,Default,,0,0,0,,Nooooo!
+Dialogue: 0,0:16:54.47,0:16:56.20,Default,,0,0,0,,I've made a\Nhorrible mistake!
+Dialogue: 0,0:16:59.91,0:17:01.61,Default,,0,0,0,,Dennis, I've got\Na big problem!
+Dialogue: 0,0:17:01.61,0:17:02.24,Default,,0,0,0,,What is it?
+Dialogue: 0,0:17:02.25,0:17:03.22,Default,,0,0,0,,Temperamental talent?
+Dialogue: 0,0:17:03.21,0:17:04.48,Default,,0,0,0,,Wardrobe malfunction?
+Dialogue: 0,0:17:04.48,0:17:09.15,Default,,0,0,0,,No! If Kat wins, I'll be trapped\Non tour with him for months!
+Dialogue: 0,0:17:09.15,0:17:11.55,Default,,0,0,0,,I've gotta make\Nsure Kat loses.
+Dialogue: 0,0:17:11.56,0:17:14.13,Default,,0,0,0,,{\i1}We are kicking off{\i0}\N{\i1}our Pet Pageant in style{\i0}
+Dialogue: 0,0:17:14.13,0:17:16.00,Default,,0,0,0,,{\i1}with the the Fashion{\i0}\N{\i1}Competition!{\i0}
+Dialogue: 0,0:17:15.99,0:17:17.96,Default,,0,0,0,,{\i1}First up, Honey-Fluff!{\i0}
+Dialogue: 0,0:17:24.27,0:17:25.67,Default,,0,0,0,,What grace!
+Dialogue: 0,0:17:25.67,0:17:27.20,Default,,0,0,0,,Such energy!
+Dialogue: 0,0:17:30.54,0:17:32.64,Default,,0,0,0,,Yes! Yes! Yes!
+Dialogue: 0,0:17:32.64,0:17:35.58,Default,,0,0,0,,The judges are looking\Nfor quiet elegance,
+Dialogue: 0,0:17:35.58,0:17:37.58,Default,,0,0,0,,so don't move.
+Dialogue: 0,0:17:37.58,0:17:40.18,Default,,0,0,0,,Next up is Mr. Kat.
+Dialogue: 0,0:17:46.56,0:17:49.16,Default,,0,0,0,,Well, that is\Nabsolutely uninspired.
+Dialogue: 0,0:17:49.16,0:17:50.93,Default,,0,0,0,,{\i1}Ha ha ha ha!{\i0}
+Dialogue: 0,0:17:54.97,0:17:56.97,Default,,0,0,0,,Now there's the fire!
+Dialogue: 0,0:17:56.97,0:17:58.20,Default,,0,0,0,,Hee hee hee hee.
+Dialogue: 0,0:17:58.20,0:18:03.10,Default,,0,0,0,,{\i1}This one burns with a{\i0}\N{\i1}passion for winning!{\i0}
+Dialogue: 0,0:18:03.11,0:18:04.88,Default,,0,0,0,,Full marks!
+Dialogue: 0,0:18:04.88,0:18:07.78,Default,,0,0,0,,Tsk, tsk. A 6 for\Nyour own daughter.
+Dialogue: 0,0:18:08.95,0:18:11.32,Default,,0,0,0,,I should've never\Ntaught him those poses!
+Dialogue: 0,0:18:11.32,0:18:15.99,Default,,0,0,0,,And finally, Lorne and\NHarley's chicken, Cacciatore!
+Dialogue: 0,0:18:28.23,0:18:30.26,Default,,0,0,0,,No points for Cacciatore.
+Dialogue: 0,0:18:30.27,0:18:32.97,Default,,0,0,0,,On to the Talent\NCompetition.
+Dialogue: 0,0:18:32.97,0:18:36.11,Default,,0,0,0,,Where is that no\Ngood, hairless ...
+Dialogue: 0,0:18:36.11,0:18:39.58,Default,,0,0,0,,Phoebe! Give a\Nguy some warning.
+Dialogue: 0,0:18:39.58,0:18:41.05,Default,,0,0,0,,Honey-Fluff, you're up!
+Dialogue: 0,0:18:41.05,0:18:44.35,Default,,0,0,0,,Oh! Honey-Fluff needs\Nmore Glimmer Puss.
+Dialogue: 0,0:18:44.35,0:18:47.22,Default,,0,0,0,,It's a special coat\Nshine enhancer.
+Dialogue: 0,0:18:47.22,0:18:50.05,Default,,0,0,0,,I would never tell\Nanyone my show secrets
+Dialogue: 0,0:18:50.05,0:18:51.68,Default,,0,0,0,,except you, Coop.
+Dialogue: 0,0:18:51.69,0:18:52.69,Default,,0,0,0,,Ungh.
+Dialogue: 0,0:18:54.72,0:18:55.89,Default,,0,0,0,,Ha ha ha ha.
+Dialogue: 0,0:18:59.40,0:19:00.40,Default,,0,0,0,,OK, Honey-Fluff.
+Dialogue: 0,0:19:00.40,0:19:02.10,Default,,0,0,0,,Jump!
+Dialogue: 0,0:19:05.64,0:19:07.37,Default,,0,0,0,,{\i1}Jump Honey-Fluff!{\i0}
+Dialogue: 0,0:19:07.37,0:19:09.67,Default,,0,0,0,,She never gets\Nstage fright!
+Dialogue: 0,0:19:13.38,0:19:16.25,Default,,0,0,0,,Did you see how\Nshiny her coat was?
+Dialogue: 0,0:19:21.85,0:19:24.75,Default,,0,0,0,,Kat replaced her fur\Nspray with liquid cement!
+Dialogue: 0,0:19:24.76,0:19:27.36,Default,,0,0,0,,Why won't you move?
+Dialogue: 0,0:19:27.36,0:19:30.36,Default,,0,0,0,,Well, two can play\Nthe sabotage game!
+Dialogue: 0,0:19:40.81,0:19:42.41,Default,,0,0,0,,Such fluid dancing!
+Dialogue: 0,0:19:42.41,0:19:45.18,Default,,0,0,0,,I am moved to the\Ncore of my being.
+Dialogue: 0,0:19:47.15,0:19:50.32,Default,,0,0,0,,Isn't he the best dancer\Nin the world, Coop?
+Dialogue: 0,0:19:57.32,0:20:00.32,Default,,0,0,0,,Wow. Maybe Cacciatore\Ncan make a comeback!
+Dialogue: 0,0:20:18.11,0:20:22.05,Default,,0,0,0,,Our final round is the\NObedience Challenge!
+Dialogue: 0,0:20:22.05,0:20:25.22,Default,,0,0,0,,The command is to "Stay!"
+Dialogue: 0,0:20:33.19,0:20:35.12,Default,,0,0,0,,Cacciatore is OUT!
+Dialogue: 0,0:20:35.13,0:20:37.33,Default,,0,0,0,,Maybe if you didn't leave\Nchicken feed lying around,
+Dialogue: 0,0:20:37.33,0:20:38.30,Default,,0,0,0,,he would've stayed still!
+Dialogue: 0,0:20:38.30,0:20:40.70,Default,,0,0,0,,Give a chicken\Na chance, man!
+Dialogue: 0,0:20:45.40,0:20:46.40,Default,,0,0,0,,Heh heh heh.
+Dialogue: 0,0:20:53.34,0:20:56.34,Default,,0,0,0,,{\i1}Look at the yummy{\i0}\N{\i1}Fishy Frisky Bit.{\i0}
+Dialogue: 0,0:20:56.35,0:20:58.12,Default,,0,0,0,,You know you want it!
+Dialogue: 0,0:20:59.82,0:21:00.52,Default,,0,0,0,,Meeoow!
+Dialogue: 0,0:21:00.52,0:21:01.75,Default,,0,0,0,,No, Mr. Kat!
+Dialogue: 0,0:21:01.75,0:21:02.48,Default,,0,0,0,,Stay!
+Dialogue: 0,0:21:02.49,0:21:03.36,Default,,0,0,0,,OUT!
+Dialogue: 0,0:21:04.29,0:21:05.26,Default,,0,0,0,,Meeoowww!
+Dialogue: 0,0:21:19.10,0:21:20.43,Default,,0,0,0,,Bravo!
+Dialogue: 0,0:21:20.44,0:21:24.08,Default,,0,0,0,,Honey-Fluff wins paws\Ndown for obedience
+Dialogue: 0,0:21:24.08,0:21:26.38,Default,,0,0,0,,under extreme conditions.
+Dialogue: 0,0:21:26.38,0:21:28.45,Default,,0,0,0,,And now to escape\Nthis mad house.
+Dialogue: 0,0:21:30.01,0:21:31.08,Default,,0,0,0,,Hey!
+Dialogue: 0,0:21:32.95,0:21:34.02,Default,,0,0,0,,Meow!
+Dialogue: 0,0:21:34.02,0:21:35.85,Default,,0,0,0,,I've got you, Mr. Kat
+Dialogue: 0,0:21:37.86,0:21:39.19,Default,,0,0,0,,I saved you a box.
+Dialogue: 0,0:21:39.19,0:21:41.39,Default,,0,0,0,,All you have to do is be\Na good little-
+Dialogue: 0,0:21:44.40,0:21:46.27,Default,,0,0,0,,That's right, Mr. Kat.
+Dialogue: 0,0:21:46.26,0:21:48.96,Default,,0,0,0,,Start practicing now so\Nwe can win next year!
+Dialogue: 0,0:21:50.83,0:21:55.90,Default,,0,0,0,,A little dry but still\Nway better than the\Nsoy pecan spinach bar.
